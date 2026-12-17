@@ -43,11 +43,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=light&perline=11" />
-    <img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" alt="Tech Stack Icons" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
