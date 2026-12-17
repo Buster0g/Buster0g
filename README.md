@@ -1,8 +1,13 @@
 > *"Woke up, took a breath, I'm still me."*
 
-
+<p align="center">
+  <img src="./assets/banner.svg" alt="Buster0g" width="100%" />
+</p>
 
 <p align="center">
+  <a href="https://moddingpack.com">
+    <img src="https://img.shields.io/badge/ModdingPack-moddingpack.com-10B981?style=for-the-badge&labelColor=07090C" alt="ModdingPack" />
+  </a>
   <img src="https://img.shields.io/badge/C%23-.NET%208-22C55E?style=for-the-badge&labelColor=07090C" alt="C# .NET 8" />
   <img src="https://img.shields.io/badge/C%2B%2B17-Native-10B981?style=for-the-badge&labelColor=07090C" alt="C++17" />
   <img src="https://img.shields.io/badge/Rust-Tauri%20v2-22C55E?style=for-the-badge&labelColor=07090C" alt="Rust Tauri v2" />
@@ -14,6 +19,8 @@
 ---
 
 <div dir="rtl">
+
+در حال حاضر دارم روی **[ModdingPack](https://moddingpack.com)** کار می‌کنم.
 
 ### زبان‌ها و فناوری‌های استفاده‌شده
 
