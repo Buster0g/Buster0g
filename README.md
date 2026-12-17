@@ -43,6 +43,16 @@
 </div>
 
 <p align="center">
+  <a href="https://open.spotify.com/track/1Anuaxs4UTPM1tufZJbqZz">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/spotify-player.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/spotify-player-light.svg" />
+      <img src="./assets/spotify-player.svg" alt="Spotify Now Playing: Yeat - King tonka" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/rpg-hud.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/rpg-hud-light.svg" />

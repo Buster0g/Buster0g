@@ -1,0 +1,126 @@
+<svg width="900" height="184" viewBox="0 0 900 184" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="spBgL" x1="0" y1="0" x2="900" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F8F5FC"/>
+      <stop offset="100%" stop-color="#F0FDF4"/>
+    </linearGradient>
+    <linearGradient id="spBarL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1DB954"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="spAccentL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1DB954"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <clipPath id="coverClipL">
+      <rect x="24" y="54" width="106" height="106" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="184" rx="14" fill="url(#spBgL)" stroke="#E2D9EE" stroke-width="1.5"/>
+
+  <path d="M1 15C1 7.26801 7.26801 1 15 1H885C892.732 1 899 7.26801 899 15V38H1V15Z" fill="#F3EFFA"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#E2D9EE" stroke-width="1"/>
+  <circle cx="24" cy="19.5" r="4.5" fill="#16A34A">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="24" fill="#0F172A" font-family="Consolas, monospace" font-size="12.5" font-weight="700">SPOTIFY // NOW_PLAYING · BUSTER0G</text>
+  <text x="874" y="24" text-anchor="end" fill="#15803D" font-family="Consolas, monospace" font-size="12" font-weight="700">AUDIO: ACTIVE</text>
+
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 132 107" to="360 132 107" dur="6s" repeatCount="indefinite"/>
+    <circle cx="132" cy="107" r="44" fill="#1E1B2E" stroke="#3B2854" stroke-width="1.5"/>
+    <circle cx="132" cy="107" r="35" fill="none" stroke="#3B2854" stroke-width="1" stroke-dasharray="14 6"/>
+    <circle cx="132" cy="107" r="26" fill="none" stroke="#3B2854" stroke-width="1" stroke-dasharray="10 8"/>
+    <circle cx="132" cy="107" r="14" fill="#1DB954" fill-opacity="0.85"/>
+    <circle cx="132" cy="107" r="4.5" fill="#FFFFFF"/>
+  </g>
+
+  <image x="24" y="54" width="106" height="106" clip-path="url(#coverClipL)" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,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"/>
+  <rect x="24" y="54" width="106" height="106" rx="10" fill="none" stroke="url(#spAccentL)" stroke-width="1.6"/>
+
+  <g transform="translate(196, 56)">
+    <circle cx="9" cy="9" r="9" fill="#16A34A"/>
+    <path d="M5 7.4C7.8 6.5 11 6.7 13.4 8.1" stroke="#08070D" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M5.6 10C8 9.2 10.6 9.4 12.6 10.6" stroke="#08070D" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M6.2 12.4C8.1 11.8 10.1 11.9 11.8 12.9" stroke="#08070D" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="26" y="13.5" fill="#15803D" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">NOW PLAYING ON SPOTIFY</text>
+  </g>
+
+  <text x="196" y="102" fill="#0F172A" font-family="Segoe UI, Inter, sans-serif" font-size="24" font-weight="800">King tonka</text>
+  <text x="196" y="123" font-family="Consolas, monospace" font-size="13">
+    <tspan fill="#E11D48" font-weight="700">Yeat</tspan>
+    <tspan fill="#64748B">  ·  King tonka (Single)</tspan>
+  </text>
+
+  <rect x="196" y="140" width="440" height="7" rx="3.5" fill="#EDE9FE"/>
+  <rect x="196" y="140" width="210" height="7" rx="3.5" fill="url(#spBarL)">
+    <animate attributeName="width" from="24" to="440" dur="24s" repeatCount="indefinite"/>
+  </rect>
+  <text x="196" y="163" fill="#64748B" font-family="Consolas, monospace" font-size="11" font-weight="700">▶ PLAYING</text>
+  <text x="636" y="163" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="11" font-weight="700">02:05</text>
+
+  <rect x="668" y="52" width="208" height="114" rx="12" fill="#FAF7FF" stroke="#E2D9EE"/>
+  <rect x="684" y="104" width="7" height="14" rx="3.5" fill="#16A34A">
+    <animate attributeName="height" values="14;42;20;14" dur="0.85s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="104;76;98;104" dur="0.85s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="697" y="88" width="7" height="30" rx="3.5" fill="#16A34A">
+    <animate attributeName="height" values="30;16;46;30" dur="1.05s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="88;102;72;88" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="710" y="96" width="7" height="22" rx="3.5" fill="#7C3AED">
+    <animate attributeName="height" values="22;48;14;22" dur="0.78s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="96;70;104;96" dur="0.78s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="723" y="78" width="7" height="40" rx="3.5" fill="#E11D48">
+    <animate attributeName="height" values="40;18;36;40" dur="0.95s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="78;100;82;78" dur="0.95s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="736" y="102" width="7" height="16" rx="3.5" fill="#16A34A">
+    <animate attributeName="height" values="16;44;24;16" dur="1.15s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="102;74;94;102" dur="1.15s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="749" y="82" width="7" height="36" rx="3.5" fill="#BE123C">
+    <animate attributeName="height" values="36;12;48;36" dur="0.82s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="82;106;70;82" dur="0.82s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="762" y="92" width="7" height="26" rx="3.5" fill="#7C3AED">
+    <animate attributeName="height" values="26;46;18;26" dur="1.00s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="92;72;100;92" dur="1.00s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="775" y="74" width="7" height="44" rx="3.5" fill="#16A34A">
+    <animate attributeName="height" values="44;20;38;44" dur="0.88s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="74;98;80;74" dur="0.88s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="788" y="100" width="7" height="18" rx="3.5" fill="#E11D48">
+    <animate attributeName="height" values="18;40;26;18" dur="1.12s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="100;78;92;100" dur="1.12s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="801" y="84" width="7" height="34" rx="3.5" fill="#6D28D9">
+    <animate attributeName="height" values="34;14;44;34" dur="0.76s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="84;104;74;84" dur="0.76s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="814" y="98" width="7" height="20" rx="3.5" fill="#16A34A">
+    <animate attributeName="height" values="20;46;16;20" dur="0.92s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="98;72;102;98" dur="0.92s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="827" y="80" width="7" height="38" rx="3.5" fill="#E11D48">
+    <animate attributeName="height" values="38;22;42;38" dur="1.08s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="80;96;76;80" dur="1.08s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="840" y="104" width="7" height="14" rx="3.5" fill="#7C3AED">
+    <animate attributeName="height" values="14;36;20;14" dur="0.84s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="104;82;98;104" dur="0.84s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="853" y="90" width="7" height="28" rx="3.5" fill="#16A34A">
+    <animate attributeName="height" values="28;16;34;28" dur="0.98s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="90;102;84;90" dur="0.98s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="684" y="130" width="176" height="24" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-opacity="0.5"/>
+  <text x="772" y="146" text-anchor="middle" fill="#15803D" font-family="Consolas, monospace" font-size="11" font-weight="700">▶ OPEN IN SPOTIFY</text>
+</svg>
