@@ -1,8 +1,6 @@
 > *"Woke up, took a breath, I'm still me."*
 
-<p align="center">
-  <img src="./assets/banner.svg" alt="Buster0g" width="100%" />
-</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-.NET%208-22C55E?style=for-the-badge&labelColor=07090C" alt="C# .NET 8" />
