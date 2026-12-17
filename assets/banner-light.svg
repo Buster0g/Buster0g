@@ -39,7 +39,7 @@
   <circle cx="48" cy="46" r="4.5" fill="#059669">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="64" y="51" fill="#047857" font-family="Segoe UI, Inter, sans-serif" font-size="14.5" font-style="italic" font-weight="600">"Woke up, took a breath, I'm still me."</text>
+  <text x="64" y="51" fill="#047857" font-family="Segoe UI, Inter, sans-serif" font-size="14.5" font-style="italic" font-weight="600">"A lot of things change, people don't change."</text>
   <text x="854" y="50" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="12">~/buster0g · ONLINE</text>
 
   <rect x="44" y="72" width="812" height="1.5" fill="#CBD5E1"/>

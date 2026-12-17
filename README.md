@@ -1,4 +1,4 @@
-> *"Woke up, took a breath, I'm still me."*
+> *"I keep my foot on the gas, no, I don't take it off."*
 
 <p align="center">
   <picture>
