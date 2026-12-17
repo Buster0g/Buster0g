@@ -10,14 +10,14 @@
 
 <p align="center">
   <a href="https://moddingpack.com">
-    <img src="https://img.shields.io/badge/ModdingPack-moddingpack.com-10B981?style=for-the-badge&labelColor=07090C" alt="ModdingPack" />
+    <img src="https://img.shields.io/badge/ModdingPack-moddingpack.com-E11D48?style=for-the-badge&labelColor=0D0A12" alt="ModdingPack" />
   </a>
-  <img src="https://img.shields.io/badge/C%23-.NET%208-22C55E?style=for-the-badge&labelColor=07090C" alt="C# .NET 8" />
-  <img src="https://img.shields.io/badge/C%2B%2B17-Native-10B981?style=for-the-badge&labelColor=07090C" alt="C++17" />
-  <img src="https://img.shields.io/badge/Rust-Tauri%20v2-22C55E?style=for-the-badge&labelColor=07090C" alt="Rust Tauri v2" />
-  <img src="https://img.shields.io/badge/JavaScript-Vite-10B981?style=for-the-badge&labelColor=07090C" alt="JavaScript Vite" />
-  <img src="https://img.shields.io/badge/PHP-WordPress-22C55E?style=for-the-badge&labelColor=07090C" alt="PHP WordPress" />
-  <img src="https://img.shields.io/badge/SQL-MySQL-10B981?style=for-the-badge&labelColor=07090C" alt="MySQL" />
+  <img src="https://img.shields.io/badge/C%23-.NET%208-7C3AED?style=for-the-badge&labelColor=0D0A12" alt="C# .NET 8" />
+  <img src="https://img.shields.io/badge/C%2B%2B17-Native-E11D48?style=for-the-badge&labelColor=0D0A12" alt="C++17" />
+  <img src="https://img.shields.io/badge/Rust-Tauri%20v2-7C3AED?style=for-the-badge&labelColor=0D0A12" alt="Rust Tauri v2" />
+  <img src="https://img.shields.io/badge/JavaScript-Vite-E11D48?style=for-the-badge&labelColor=0D0A12" alt="JavaScript Vite" />
+  <img src="https://img.shields.io/badge/PHP-WordPress-7C3AED?style=for-the-badge&labelColor=0D0A12" alt="PHP WordPress" />
+  <img src="https://img.shields.io/badge/SQL-MySQL-E11D48?style=for-the-badge&labelColor=0D0A12" alt="MySQL" />
 </p>
 
 <p align="center">
