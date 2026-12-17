@@ -1,7 +1,11 @@
 > *"Woke up, took a breath, I'm still me."*
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Buster0g" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner.svg" alt="Buster0g" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -17,7 +21,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider.svg" alt="divider" width="100%" />
+  </picture>
 </p>
 
 <div dir="rtl">
@@ -27,15 +35,35 @@
 </div>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Buster0g Terminal Stack" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+    <img src="./assets/terminal.svg" alt="Buster0g Terminal Stack" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" alt="Tech Stack Icons" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=light&perline=11" />
+    <img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" alt="Tech Stack Icons" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Buster0g/Buster0g/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Buster0g/Buster0g/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Buster0g/Buster0g/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider.svg" alt="divider" width="100%" />
+  </picture>
 </p>
 
 <div dir="rtl">
