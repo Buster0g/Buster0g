@@ -32,24 +32,15 @@
   </picture>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="220">
-      <img src="./assets/revi.gif" width="195" alt="Buster0g Anime Mood" />
-    </td>
-    <td>
-      <div dir="rtl">
-        <h3>پروفایل گیمر / دولوپر</h3>
-        <p>در حال حاضر دارم روی <strong><a href="https://moddingpack.com">ModdingPack</a></strong> کار می‌کنم.</p>
-        <ul>
-          <li><strong>کلاس:</strong> معماری ابزار، لانچر دسکتاپ و قفل بومی</li>
-          <li><strong>ماموریت فعال:</strong> لانچر، سیستم امنیتی صوتی و API سرور</li>
-          <li><strong>فناوری کلیدی:</strong> <code>C#</code> · <code>C++17</code> · <code>Rust</code> · <code>PHP</code> · <code>SQL</code></li>
-        </ul>
-      </div>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/revi.gif" width="320" alt="Buster0g Anime Mood" />
+</p>
+
+<div dir="rtl">
+
+در حال حاضر دارم روی **[ModdingPack](https://moddingpack.com)** کار می‌کنم.
+
+</div>
 
 <p align="center">
   <picture>
