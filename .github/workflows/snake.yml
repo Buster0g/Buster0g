@@ -13,7 +13,7 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     steps:
       - name: generate github-contribution-grid-snake.svg
@@ -24,7 +24,14 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#E11D48&color_dots=#F1EEF6,#FECDD3,#FDA4AF,#F43F5E,#9F1239
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#F43F5E&color_dots=#16111B,#4C0519,#881337,#E11D48,#FB7185
 
-      - name: push github-contribution-grid-snake.svg to the output branch
+      - name: generate arcade pacman contribution graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman'
+          hide_month_labels: 'true'
+
+      - name: push generated SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

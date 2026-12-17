@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Consolas&weight=700&size=15&duration=3200&pause=1400&color=FB7185&center=true&vCenter=true&width=720&height=34&lines=ACTIVE+QUEST%3A+ModdingPack+%28Launcher+%C2%B7+Native+Lock+%C2%B7+Web+API%29;%22Woke+up%2C+took+a+breath%2C+I%27m+still+me.%22;%22Nothing+I+do+could+be+replaced.%22" alt="Typing Status" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
@@ -28,11 +32,32 @@
   </picture>
 </p>
 
-<div dir="rtl">
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <img src="./assets/revi.gif" width="195" alt="Buster0g Anime Mood" />
+    </td>
+    <td>
+      <div dir="rtl">
+        <h3>پروفایل گیمر / دولوپر</h3>
+        <p>در حال حاضر دارم روی <strong><a href="https://moddingpack.com">ModdingPack</a></strong> کار می‌کنم.</p>
+        <ul>
+          <li><strong>کلاس:</strong> معماری ابزار، لانچر دسکتاپ و قفل بومی</li>
+          <li><strong>ماموریت فعال:</strong> لانچر، سیستم امنیتی صوتی و API سرور</li>
+          <li><strong>فناوری کلیدی:</strong> <code>C#</code> · <code>C++17</code> · <code>Rust</code> · <code>PHP</code> · <code>SQL</code></li>
+        </ul>
+      </div>
+    </td>
+  </tr>
+</table>
 
-در حال حاضر دارم روی **[ModdingPack](https://moddingpack.com)** کار می‌کنم.
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/rpg-hud.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/rpg-hud-light.svg" />
+    <img src="./assets/rpg-hud.svg" alt="Buster0g RPG Player HUD" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -73,3 +98,11 @@
 | **ابزارها و زیرساخت** | `MySQL` · `MSVC` · `Unity Native Plugins` · `Git` |
 
 </div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Buster0g/Buster0g/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Buster0g/Buster0g/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Buster0g/Buster0g/output/pacman-contribution-graph-dark.svg" />
+  </picture>
+</p>
