@@ -1,51 +1,71 @@
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="235" viewBox="0 0 900 235" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#06080B"/>
-      <stop offset="55%" stop-color="#0B1115"/>
-      <stop offset="100%" stop-color="#071410"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050709"/>
+      <stop offset="55%" stop-color="#0A1014"/>
+      <stop offset="100%" stop-color="#06150F"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 50) rotate(25) scale(340 170)">
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 90) rotate(20) scale(360 160)">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 175) rotate(-20) scale(300 140)">
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 185) rotate(-18) scale(300 130)">
       <stop offset="0%" stop-color="#22C55E" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="44" y1="0" x2="856" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#22C55E" stop-opacity="0.05"/>
+    <linearGradient id="beam" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22C55E" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
-  <rect width="900" height="220" rx="16" fill="url(#glowLeft)"/>
-  <rect width="900" height="220" rx="16" fill="url(#glowRight)"/>
-  <rect x="1" y="1" width="898" height="218" rx="15" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="900" height="235" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="235" rx="16" fill="url(#glow1)"/>
+  <rect width="900" height="235" rx="16" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="898" height="233" rx="15" stroke="#1E293B" stroke-width="1.5"/>
 
-  <g stroke="#10B981" stroke-opacity="0.07" stroke-width="1">
-    <line x1="0" y1="55" x2="900" y2="55"/>
-    <line x1="0" y1="110" x2="900" y2="110"/>
-    <line x1="0" y1="165" x2="900" y2="165"/>
-    <line x1="180" y1="0" x2="180" y2="220"/>
-    <line x1="360" y1="0" x2="360" y2="220"/>
-    <line x1="540" y1="0" x2="540" y2="220"/>
-    <line x1="720" y1="0" x2="720" y2="220"/>
+  <!-- Subtle matrix grid -->
+  <g stroke="#10B981" stroke-opacity="0.065" stroke-width="1">
+    <line x1="0" y1="58" x2="900" y2="58"/>
+    <line x1="0" y1="116" x2="900" y2="116"/>
+    <line x1="0" y1="174" x2="900" y2="174"/>
+    <line x1="150" y1="0" x2="150" y2="235"/>
+    <line x1="300" y1="0" x2="300" y2="235"/>
+    <line x1="450" y1="0" x2="450" y2="235"/>
+    <line x1="600" y1="0" x2="600" y2="235"/>
+    <line x1="750" y1="0" x2="750" y2="235"/>
   </g>
 
-  <!-- Top unattributed quote -->
-  <circle cx="52" cy="46" r="4" fill="#22C55E"/>
-  <text x="66" y="51" fill="#86EFAC" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-style="italic" font-weight="500">"Woke up, took a breath, I'm still me."</text>
+  <!-- Cyber corner brackets -->
+  <path d="M22 36 V20 H38" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M862 20 H878 V36" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 199 V215 H38" stroke="#10B981" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M862 215 H878 V199" stroke="#10B981" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
 
-  <rect x="44" y="72" width="812" height="1.5" fill="url(#accentLine)"/>
+  <!-- Top HUD bar with unattributed quote -->
+  <circle cx="48" cy="46" r="4.5" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="64" y="51" fill="#86EFAC" font-family="Segoe UI, Inter, sans-serif" font-size="14.5" font-style="italic" font-weight="500">"Woke up, took a breath, I'm still me."</text>
+  <text x="854" y="50" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="12">~/buster0g · ONLINE</text>
+
+  <!-- Animated scanline -->
+  <rect x="44" y="72" width="812" height="1.5" fill="#1E293B"/>
+  <rect x="44" y="72" width="180" height="1.5" fill="url(#beam)">
+    <animate attributeName="x" values="44;676;44" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
 
   <!-- Handle -->
-  <text x="44" y="138" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="46" font-weight="800" letter-spacing="1.5">BUSTER</text>
-  <text x="242" y="138" fill="#22C55E" font-family="Consolas, monospace" font-size="20" font-weight="600">@Buster0g</text>
+  <text x="44" y="140" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="48" font-weight="800" letter-spacing="2">BUSTER</text>
+  <text x="252" y="140" fill="#22C55E" font-family="Consolas, monospace" font-size="21" font-weight="700">@Buster0g</text>
 
-  <!-- Tech summary tags -->
-  <text x="44" y="180" fill="#94A3B8" font-family="Consolas, monospace" font-size="13.5">C# · C++17 · Rust · JavaScript · PHP · SQL</text>
-  <text x="856" y="180" text-anchor="end" fill="#64748B" font-family="Consolas, monospace" font-size="13">moddingpack.com</text>
+  <!-- Right side HUD emblem -->
+  <rect x="694" y="98" width="160" height="50" rx="10" fill="#0B1914" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="774" y="120" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">CURRENT BUILD</text>
+  <text x="774" y="138" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700">ModdingPack</text>
+
+  <!-- Bottom tags -->
+  <text x="44" y="192" fill="#94A3B8" font-family="Consolas, monospace" font-size="13.5">C# · C++17 · Rust · JavaScript · PHP · SQL</text>
+  <text x="854" y="192" text-anchor="end" fill="#10B981" font-family="Consolas, monospace" font-size="13">moddingpack.com</text>
 </svg>

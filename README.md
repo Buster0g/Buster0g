@@ -16,11 +16,29 @@
   <img src="https://img.shields.io/badge/SQL-MySQL-10B981?style=for-the-badge&labelColor=07090C" alt="MySQL" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
 
 <div dir="rtl">
 
 در حال حاضر دارم روی **[ModdingPack](https://moddingpack.com)** کار می‌کنم.
+
+</div>
+
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Buster0g Terminal Stack" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,rust,tauri,js,vite,php,wordpress,mysql,git&theme=dark&perline=11" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</p>
+
+<div dir="rtl">
 
 ### زبان‌ها و فناوری‌های استفاده‌شده
 
