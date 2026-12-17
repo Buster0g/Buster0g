@@ -38,7 +38,7 @@
   <text x="220" y="192" fill="#10B981" font-family="Consolas, monospace" font-size="13.5" font-weight="700">Toolchain</text>
   <text x="342" y="192" fill="#CBD5E1" font-family="Consolas, monospace" font-size="13.5">MySQL  ·  MSVC  ·  Unity Native Plugins  ·  Git</text>
 
-  <text x="220" y="214" fill="#64748B" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-style="italic">"Bought a whole new planet, it's mine."</text>
+  <text x="220" y="214" fill="#64748B" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-style="italic">"Nothing I do could be replaced."</text>
 
   <rect x="760" y="204" width="16" height="8" rx="2" fill="#06080B"/>
   <rect x="780" y="204" width="16" height="8" rx="2" fill="#10B981"/>

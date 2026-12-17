@@ -1,4 +1,4 @@
-> *"I keep my foot on the gas, no, I don't take it off."*
+> *"I never touch anything after it's done."*
 
 <p align="center">
   <picture>
