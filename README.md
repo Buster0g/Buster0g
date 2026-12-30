@@ -38,7 +38,7 @@
 
 <div dir="rtl">
 
-در حال حاضر دارم روی **[ModdingPack](https://moddingpack.com)** کار می‌کنم.
+در حال حاضر دارم روی **[ModdingPack](https://moddingpack.com)** کار میکنم.
 
 </div>
 
